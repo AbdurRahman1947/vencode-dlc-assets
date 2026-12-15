@@ -1,0 +1,39 @@
+{
+  "builtAt": "2026-12-15T07:03:52.904Z",
+  "releaseBaseUrl": "https://github.com/AbdurRahman1947/vencode-dlc-assets/releases/download/v1.0.0",
+  "packs": [
+    {
+      "id": "vencode_2d_studio",
+      "zipName": "vencode-2d-studio.zip",
+      "name": "2D & Sprite Workstation",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "sizeBytes": 8293,
+      "sizeMB": 0.008,
+      "sha256": "0aee5d692417fa7e39d0de3798f5a1bc45e712da4ccd2ffef256538e163f2285",
+      "downloadUrl": "https://github.com/AbdurRahman1947/vencode-dlc-assets/releases/download/v1.0.0/vencode-2d-studio.zip"
+    },
+    {
+      "id": "vencode_vfx_engine",
+      "zipName": "vencode-vfx-engine.zip",
+      "name": "EmberGen GPU VFX Engine",
+      "version": "1.0.0",
+      "fileCount": 5,
+      "sizeBytes": 27923,
+      "sizeMB": 0.027,
+      "sha256": "7c96b3fe6ff07420ddaaa35ea8d741997efa3f9a37f02a7ba9b6e6cb8070bed7",
+      "downloadUrl": "https://github.com/AbdurRahman1947/vencode-dlc-assets/releases/download/v1.0.0/vencode-vfx-engine.zip"
+    },
+    {
+      "id": "vencode_3d_blender",
+      "zipName": "vencode-3d-blender.zip",
+      "name": "Blender 3D & Cycles Core",
+      "version": "1.0.0",
+      "fileCount": 7,
+      "sizeBytes": 56298,
+      "sizeMB": 0.054,
+      "sha256": "fab0665487d28403288214d087a0be496c343234d8360d3537cdc293445a2c5b",
+      "downloadUrl": "https://github.com/AbdurRahman1947/vencode-dlc-assets/releases/download/v1.0.0/vencode-3d-blender.zip"
+    }
+  ]
+}
